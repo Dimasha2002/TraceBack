@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">TraceBack</string>
+    <string name="launch_title">Let\'s help you find it!</string>
+    <string name="welcome_title">Welcome to TraceBack</string>
+    <string name="sign_in">Sign in</string>
+    <string name="register">Register</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign up</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+    <string name="submit">Submit</string>
+    <string name="update">Update</string>
+    <string name="logout">Log out</string>
+</resources>
